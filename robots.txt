@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-dino-labs.com/sitemap.xml
