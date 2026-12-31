@@ -30,7 +30,7 @@ p{margin:0;max-width:56ch;text-wrap:pretty}a{color:inherit;text-underline-offset
 <style>footer{background:var(--ink);color:var(--card);padding:40px max(5vw,20px)}
 footer .in{display:grid;gap:20px 64px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));font-size:21px}
 footer button{font:inherit;color:inherit;background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;text-align:left}footer button:disabled{text-decoration:none;cursor:default}
-footer h3{font-size:14px;margin-bottom:10px}
+footer h3{font-size:14px;margin-bottom:10px}footer .by{max-width:1180px;margin:28px auto 0;font-size:17px;color:#c9b79f}
 </style></head>
 <body>
 <style>
@@ -45,7 +45,8 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:8px 0;text-decoration:n
 #hero .coin{font:clamp(14px,1.7vw,20px)/1.6 Press,monospace;max-width:none;margin:22px 0 0}
 #hero .coin+p{margin-top:16px}
 #hero>svg{display:block;width:100%;height:clamp(250px,36vw,430px);margin-top:-20px}
-@media(min-width:900px){#hero>svg{margin-top:-150px}}
+@media(min-width:900px){#hero>svg{margin-top:-150px;overflow:visible}}
+@media(min-width:1500px){.duck{transform:translateX(-70px)}}@media(min-width:1600px){.cl{display:none}}@media(min-width:1750px){.duck{transform:translateX(-106px)}}@media(min-width:2200px){.duck{transform:translateX(-175px)}.cl{display:none}}
 </style>
 <header><div class="in"><a href="../index.html#hero" aria-label="The Dino Labs, home"><svg width="1136" height="224" viewBox="0 0 1136 224" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="16" y="80" width="16" height="16" fill="#F4A127"/>
@@ -217,6 +218,6 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:8px 0;text-decoration:n
 
 <footer><div class="in"><div id="legal"><h3>Legal notice</h3><p>The Dino Labs LLC<br>7901 4th St N, Ste 300<br>St. Petersburg, FL 33702, USA</p></div>
 <div><h3>Represented by</h3><p>Mikail Akcocuk, also responsible for the content of this website.</p></div>
-<div><h3>Contact</h3><p>info@the-dino-labs.com</p><p><a id="privacy-link" href="index.html">Privacy policy</a></p><p><button id="stats" type="button">Statistics settings</button></p><p>Avatars made with <a href="https://www.avatarsinpixels.com/">Avatars In Pixels</a></p><p>© 2026 The Dino Labs LLC</p></div></div></footer>
+<div><h3>Contact</h3><p>info@the-dino-labs.com</p><p><a id="privacy-link" href="index.html">Privacy policy</a></p><p><button id="stats" type="button">Statistics settings</button></p><p>© 2026 The Dino Labs LLC</p></div></div><p class="by">Pixel avatars: <a href="https://www.avatarsinpixels.com/">Avatars In Pixels</a>. Apple, the Apple logo and App Store are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p></footer>
 <script src="../analytics.js"></script>
 </body></html>
